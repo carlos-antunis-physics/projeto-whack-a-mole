@@ -1,7 +1,7 @@
 <div align="center">
 
 [
-    <img src="https://raw.githubusercontent.com/carlos-antunis-physics/carlos-antunis-physics/refs/heads/main/assets/UFAL.png" width="150"></img>
+    <img src="https://ufal.br/ufal/comunicacao/identidade-visual/brasao/por-extenso/png.png" width="150"></img>
 ](#---)
 
 ##      Projeto Whack-a-Mole
